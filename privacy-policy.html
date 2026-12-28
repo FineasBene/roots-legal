@@ -26,7 +26,7 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p class="muted">Roots: Quit Bad Habits &amp; Grow · Last updated: December 15, 2026</p>
+  <p class="muted">Roots: Quit Bad Habits &amp; Grow · Last updated: December 28, 2026</p>
 
   <p>This Privacy Policy explains how <strong>FBBF Studio</strong> ("we", "us", "our"), the data
   controller, handles your information in the <strong>Roots</strong> mobile application ("the App").
@@ -40,8 +40,9 @@
       an email address, we email you a one-time code to confirm it; we also email a code when you
       reset your password.</li>
     <li><strong>App content you create:</strong> the habits you add (name, icon, colour, daily
-      cost, chosen currency, and the tree you choose for each plant), your start dates, streaks and
-      best streaks, your reset history (when it happened, how long the streak lasted, and the
+      cost, chosen currency, how many minutes a day the habit used to take if you tell us, and the
+      tree you choose for each plant), your start dates (including an earlier day, if you had already
+      quit), streaks and best streaks, your reset history (when it happened, how long the streak lasted, and the
       trigger or note you add, if any), the times you tap "I'm resisting", which daily cards you
       have read, your garden's growth stage and the days you opened the App, and the savings
       calculated from this data.</li>
@@ -50,51 +51,78 @@
         <li>Any signed-in Roots user who types your exact username can find you and see your
           username, display name and earned badges. Your username is not visible to anyone who is
           not signed in.</li>
-        <li><em>Friends (optional):</em> once you accept a friend, they can see your garden: for
-          each active habit, its name, icon, colour, daily cost, start date and streak, and the
-          savings estimated from them.</li>
+        <li><em>Friends (optional):</em> once you accept a friend, they see your username,
+          display name and earned badges, not your garden. Only versions of the App older than 1.0.7
+          still show friends your garden (for each active habit, its name, icon, colour, daily cost,
+          start date and streak, and the savings estimated from them); we are switching that access
+          off.</li>
         <li><em>Duels (optional):</em> the person you duel with — a friend, or whoever uses an
-          invite code you share — sees your username, display name, the plant you duel with (its
-          habit name, icon and start date), the duel's length and whether you gave in.</li>
-        <li><em>Community challenges (optional):</em> your participation and result are recorded;
+          invitation link or code you share — sees your username, display name, the plant you duel
+          with (its habit name, icon, colour, tree and start date), the duel's length and whether you
+          gave in. If you choose to keep your habit private (from version 1.0.8), they see the plant
+          and its days, but not the habit's name or icon.</li>
+        <li><em>Global challenges (optional):</em> your participation and result are recorded;
           other users see only totals (how many joined and how many are still in), never who.</li>
       </ul></li>
     <li><strong>Purchase status:</strong> whether you have an active subscription. Payments are
       processed by the app store (Google Play / Apple); we do not receive or store your card or
       banking details. If your account receives the free Pro week, we store when it started and
       whether you have seen its end summary; if a discount offer is unlocked for your account (for
-      example the 30% offer after the Pro week), we store which offer and when it was unlocked, so
+      example the 30% offer that comes with the Pro week), we store which offer and when it was unlocked, so
       it runs for the stated time and only once. Subscriptions are managed through RevenueCat, which
       receives your account id and your purchase and subscription history from the app store.</li>
-    <li><strong>Notifications:</strong> reminders about your daily cards are scheduled on your
-      phone; for habits that may be sensitive their text does not name the habit. If you allow
+    <li><strong>Notifications:</strong> reminders are scheduled on your phone: your daily card and
+      weekly recap, the end of a duel, a global challenge you asked to be reminded about, the end of
+      a free trial or of the free Pro week, and discount offers. For habits that may be sensitive
+      their text does not name the habit. You can switch garden reminders and Pro offers off in
+      Settings. If you allow
       notifications, we also store your phone's push token so we can tell you about friend
       requests and duels.</li>
-    <li><strong>Usage analytics:</strong> we record a small, fixed list of in-app events — the
-      app being opened, a screen being reached, a tutorial page being viewed or the tutorial
-      being finished, a sign-in or sign-up attempt succeeding or failing (with the method used
-      and a short error category), a username being chosen or rejected, a habit being created
-      or reset, the "I'm resisting" button being tapped, the "Your pattern" summary being shown
-      after a reset, a day on which the app was opened and a discount offer being unlocked or
-      opened, the free Pro week being started, its gift card being opened, its end summary being
-      shown and the choice made there (Pro or Free), a tree being chosen or a locked tree being
-      tapped, today's challenge being opened or marked as done, a duel being started or accepted,
-      a card being opened, a notification being opened, a sign-up confirmation code being sent, your answer to the notification prompt,
-      our reminder explanation screen being shown and the choice made on it, whether
-      notifications are allowed on your phone, a request to rate the app being shown or
-      skipped, the paywall being shown or closed, a plan being selected, store prices loading or
-      failing to load, a purchase or free trial being started, cancelled, failing or
-      completing, and purchases being restored. On Android we also record the campaign label of
-      the link that led to the install. Each event carries only what is
-      needed to count it: never the name
-      of a habit, never a note, never an email or a username. Events are tied to your account id
-      so the same person is not counted twice across devices. There is no automatic capture of
-      taps or screens. You can turn this off at any time in Settings, and nothing is sent while
-      it is off.</li>
+    <li><strong>Usage analytics:</strong> we record a small, fixed list of in-app events:
+      <ul>
+        <li><em>Getting in:</em> the app being opened; a tutorial page being viewed, the tutorial
+          being finished, and the "invite a friend" choice on it; a sign-in, sign-up, password reset
+          or code screen being reached; an attempt succeeding or failing (with the method used and a
+          short error category); a confirmation code being sent; the username screen being reached
+          and a username being chosen or rejected. On Android, also the campaign label of the link
+          that led to the install.</li>
+        <li><em>Your plants:</em> a habit being created (how many you have, whether it came from a
+          suggestion and whether you had already quit, not since when) or reset (how many days it
+          had lasted); the time a habit used to take being set (whether it is counted, never how
+          many minutes); a tree being chosen or a locked tree being tapped; "I'm resisting" being
+          tapped; the "Your pattern" summary being shown after a reset (how many slips it counts,
+          never the cause); a card being opened (its day number); a day on which the app was opened,
+          and the discount for seven different days being unlocked or opened.</li>
+        <li><em>Your week, duels and challenges:</em> the weekly page or an older week being opened;
+          a week being shared (whether the habit name and the amount were switched on, never what
+          they were); a duel being started or accepted, its invitation being sent again or its link
+          being opened, and a friend being challenged from a medal; today's challenge being opened or
+          marked as done; a global challenge being joined, or its reminder being switched on or off
+          (never which challenge).</li>
+        <li><em>Notifications and ratings:</em> our reminder explanation screen being shown and the
+          choice made on it, your answer to the notification prompt, whether notifications are
+          allowed on your phone, a notification being opened (which kind), and a request to rate the
+          app being shown or skipped.</li>
+        <li><em>Pro:</em> the price page being shown or closed (what led to it and for how long), a
+          plan being selected, store prices loading or failing to load; a purchase or free trial
+          being started, cancelled, failing or completing, and purchases being restored; the reason
+          you may tap after closing a payment, and the welcome screen after a payment; the free Pro
+          week being started, its gift card and the screens on its first day, in the middle, on its
+          last day and at its end being shown, the offer shown on day 30, and the choice made on
+          each of them.</li>
+      </ul>
+      Each event carries only what is needed to count it: never the name of a habit, never a note,
+      never an email or a username. The analytics library adds basic technical details (app version,
+      phone model, operating system, screen size, language and time zone). Events are tied to your
+      account id so the same person is not counted twice across devices. There is no automatic
+      capture of taps or screens. You can turn this off at any time in Settings, and nothing is sent
+      while it is off.</li>
     <li><strong>Technical data:</strong> we store an authentication session token on your device
       (in the device secure storage) so you stay signed in. A copy of your habit data is also
-      cached locally on your device so the App works offline. Your daily challenges and how many
-      times the App has asked about reminders are kept only on your device.</li>
+      cached locally on your device so the App works offline. Your daily challenges, the
+      challenge reminders you set and how many times the App has asked about reminders are kept only
+      on your device. If you install the App from a duel invitation on Android, Google Play passes
+      the invitation code to the App, which uses it only to open that duel.</li>
   </ul>
   <p><strong>Our website</strong> (rootsquitbadhabits.com, formerly tryroots.github.io): when you visit, the page records a few
   anonymous events (a page being viewed, a store button being tapped, the store opening or being
@@ -103,7 +131,8 @@
   engine or an AI assistant, without the rest of its address), your device type (iPhone, Android or computer) and browser family. The
   website sets no cookies and records no account id, name or email. To avoid opening the store
   twice, it keeps a one-visit marker in your browser's session storage. These events go to
-  PostHog (EU).</p>
+  PostHog (EU). The page that opens a duel invitation reads the code from the link and records no
+  events.</p>
   <p>We do <strong>not</strong> collect your precise location, contacts, photos, microphone, or
   advertising identifiers, and we do <strong>not</strong> use third-party advertising, ad
   networks, or cross-app tracking. The only analytics we run are the product events described
@@ -124,9 +153,9 @@
     <tr><th>Purpose</th><th>Legal basis (GDPR Art. 6 / Art. 9)</th></tr>
     <tr><td>Create and maintain your account, sign you in, sync your habits across devices,
       show your progress and savings.</td><td>Performance of a contract (Art. 6(1)(b)).</td></tr>
-    <tr><td>Process sensitive habit data and share a limited garden view through optional social
+    <tr><td>Process sensitive habit data and share what section 1 describes through optional social
       features.</td><td>Your explicit consent (Art. 9(2)(a)), given by entering the data and
-      choosing to use friends/challenges.</td></tr>
+      choosing to use friends, duels or challenges.</td></tr>
     <tr><td>Manage your subscription and unlock Pro features.</td><td>Performance of a contract
       (Art. 6(1)(b)).</td></tr>
     <tr><td>Email you the codes that confirm your address and reset your password; send the
@@ -165,6 +194,9 @@
       code (sign-up confirmation, password reset).</li>
     <li><strong>Expo</strong> — delivers push notifications. Receives your phone's push token and
       the text of the notification (for example a friend's display name).</li>
+    <li><strong>GitHub</strong> — hosts our website, these pages and a small public status file the
+      App reads. Like any web host, it receives your internet address with each request; we send it
+      no account data.</li>
     <li><strong>Google and Apple</strong> — optional sign-in, and the app stores' billing, which
       they run under their own privacy policies.</li>
     <li><strong>Other users</strong> — only what section 1 describes, through the features you
