@@ -113,10 +113,15 @@
       </ul>
       Each event carries only what is needed to count it: never the name of a habit, never a note,
       never an email or a username. The analytics library adds basic technical details (app version,
-      phone model, operating system, screen size, language and time zone). Events are tied to your
-      account id so the same person is not counted twice across devices. There is no automatic
+      phone model, operating system, screen size, language and time zone) and the country, estimated
+      from your internet address; the address itself is not kept. Until December 28, 2026 the
+      estimate also included the city and region. Events are tied to your account id so the same
+      person is not counted twice across devices. In versions after 1.0.8 they also carry a random
+      number made for that copy of the App, so several accounts on one phone are not counted as
+      several people; it says nothing about you or your phone. There is no automatic
       capture of taps or screens. You can turn this off at any time in Settings, and nothing is sent
-      while it is off.</li>
+      while it is off. In versions up to 1.0.8 an error can switch it back on when the App is opened
+      again; the next version corrects this.</li>
     <li><strong>Technical data:</strong> we store an authentication session token on your device
       (in the device secure storage) so you stay signed in. A copy of your habit data is also
       cached locally on your device so the App works offline. Your daily challenges, the
@@ -128,7 +133,7 @@
   anonymous events (a page being viewed, a store button being tapped, the store opening or being
   blocked) with a random id that lasts for that one visit, the page and its language, the source
   of the link (for example an ad label, or the name of the site that sent you, such as a search
-  engine or an AI assistant, without the rest of its address), your device type (iPhone, Android or computer) and browser family. The
+  engine or an AI assistant, without the rest of its address), your device type (iPhone, Android or computer), browser family and country (estimated in the same way as in the App). The
   website sets no cookies and records no account id, name or email. To avoid opening the store
   twice, it keeps a one-visit marker in your browser's session storage. These events go to
   PostHog (EU). The page that opens a duel invitation reads the code from the link and records no
